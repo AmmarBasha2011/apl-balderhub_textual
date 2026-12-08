@@ -1,0 +1,20 @@
+{
+  "name": "balderhub_textual",
+  "package": "balderhub-textual",
+  "version": "1.0.0",
+  "title": "مكتبة balderhub_textual — مكتبة balderhub للغة APL للغة APL",
+  "description": "مكتبة balderhub للغة APL. كلمات عربية للغة APL تلف حزمة balderhub.",
+  "entry": "balderhub_textual_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "balderhub-textual"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "balderhub_textual"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-balderhub_textual"
+}
